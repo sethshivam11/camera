@@ -202,11 +202,16 @@ export default function App() {
           mode={mode}
           disabled
         />
-        <View className="flex-1 bg-black justify-center items-center px-6">
-          <AntDesign name="warning" size={50} color="white" />
-          <Text className="text-white text-center text-lg">
-            Please grant required permissions to use the app.
-          </Text>
+        <View className="flex-1 bg-black justify-center items-center px-6 gap-5">
+          <AntDesign name="warning" size={60} color="#FFD700" />
+          <View className="gap-1">
+            <Text className="text-center text-white text-2xl font-bold tracking-tighter">
+              Permissions Required
+            </Text>
+            <Text className="text-white text-center text-sm">
+              Please grant required permissions to use the app.
+            </Text>
+          </View>
         </View>
         <Footer
           mode={mode}

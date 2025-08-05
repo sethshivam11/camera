@@ -17,7 +17,7 @@ const Zoom = ({
         value={zoom}
         onValueChange={(value) => setZoom(value)}
         maximumValue={1}
-        maximumTrackTintColor="#fff"
+        maximumTrackTintColor={disabled ? "#6b7280" : "#fff"}
         disabled={disabled}
       />
     </View>

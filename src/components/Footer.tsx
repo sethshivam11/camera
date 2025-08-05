@@ -48,12 +48,12 @@ const Footer = ({
           <Text className="text-white group-disabled:text-gray-400">Photo</Text>
         </TouchableOpacity>
         <TouchableOpacity
-          className={`${mode === "video" ? "bg-gray-800" : ""} py-2 px-4 rounded-full`}
+          className={`${mode === "video" ? "bg-gray-800" : ""} py-2 px-4 rounded-full group`}
           onPress={() => setMode("video")}
           disabled={recordingStarted || disabled}
           activeOpacity={0.8}
         >
-          <Text className="text-white">Video</Text>
+          <Text className="text-white group-disabled:text-gray-400">Video</Text>
         </TouchableOpacity>
       </View>
       <View className="flex-row items-center justify-around w-full gap-2 p-4 pb-8">
@@ -95,7 +95,7 @@ const Footer = ({
         )}
         {mode === "picture" ? (
           <TouchableOpacity
-            className="border-2 border-white p-1 rounded-full"
+            className="border-2 border-white p-1 rounded-full disabled:opacity-50"
             onPress={handleClickPhoto}
             activeOpacity={0.8}
             disabled={disabled}
@@ -121,7 +121,7 @@ const Footer = ({
           </View>
         )}
         <TouchableOpacity
-          className="bg-gray-800 p-2 w-[36px] h-[36px] justify-center items-center rounded-full"
+          className="bg-gray-800 p-2 w-[36px] h-[36px] justify-center items-center rounded-full disabled:opacity-50"
           onPress={toggleCamera}
           activeOpacity={0.8}
           disabled={recordingStarted || disabled}
